@@ -1,0 +1,5 @@
+# Section 2.01. Services districts and their territories.
+
+The territory of the consolidated government is divided into a general services district and five urban services districts. The general services district consists of the total territory within Duval County. The first urban services district initially consists of the territory which immediately prior to the effective date of the original charter of the consolidated government of the City of Jacksonville [October 1, 1968] was included in the corporate limits of the former City of Jacksonville. The second urban services district initially consists of the territory of the City of Jacksonville Beach. The third urban services district initially consists of the territory of the City of Atlantic Beach. The fourth urban services district initially consists of the territory of the City of Neptune Beach. The fifth urban services district initially consists of the territory of the Town of Baldwin.
+
+(Laws of Fla., Ch. 67-1535; Laws of Fla., Ch. 78-536, § 2; Laws of Fla., Ch. 92-341, § 1)
