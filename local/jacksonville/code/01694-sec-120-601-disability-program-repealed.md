@@ -1,0 +1,5 @@
+# Sec. 120.601. Disability Program Repealed.
+
+Effective as of the beginning of the first full pay period after October 1, 2017, all disability benefits created pursuant to Part VI are repealed. Members receiving disability benefits pursuant to the Disability Program established in Part VI, as of September 30, 2017, shall continue to receive disability benefits through the disability program for the type of plan they were a member of at the time of their application for disability, i.e. defined benefit or defined contribution, and consistent with the terms of each respective program. The remaining assets of the Disability Program, together with any earnings and the actuarial liability for benefits payable, as of September 30, 2017, shall proportionally transfer
+
+*Editor’s note—Ord. 2017-258-E, § 1, amended the Code by repealing former Pt. VI, §§ 120.601—120.608, and adding a new Pt. VI. Former Pt. VI pertained to similar subject matter, and derived from Ord. 2007-1136-E; Ord. 2008-1092-E; and Ord. 2009-336-E.
