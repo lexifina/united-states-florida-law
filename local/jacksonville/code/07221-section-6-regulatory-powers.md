@@ -1,0 +1,5 @@
+# Section 6. Regulatory powers.
+
+(1) The state shall have regulatory powers over all facilities constructed or acquired and shall have all powers granted under this act pursuant to the provisions of parts II and IV of chapter 403, Florida Statutes, or through any other applicable statute or special law. The city shall possess supervisory powers over any facilities constructed or acquired and all powers granted under the provisions of this act and through any other applicable statute or special law.
+
+(2) Any application by the city for a permit under s. 403.707, Florida Statutes, or for a certificate under part II of chapter 403, Florida Statutes, with respect to the solid waste disposal and resource recovery system shall contain a general description of the manner in which the city proposes to exercise its regulatory authority under sections 4 and 6 and subsection (8) of section 5 of this act and the manner in which any municipality proposes to exercise its regulatory authority under section 6.
