@@ -1,0 +1,5 @@
+# Sec. 656.399.15. Applicability.
+
+When the regulations of this Zoning Overlay impose a different restriction upon the use of buildings or land, or upon the height of buildings, or require other conditions than are imposed or required by other ordinances, other than those ordinances approving Planned Unit Development, adopted prior to this Subpart, the provisions of this Section shall control. Additionally, the parking requirements of this Zoning Overlay shall supersede any conflicting parking requirements set forth in Part 6 of the Zoning Code. It is intended that this Subpart shall be applied to support the historic designation and characteristics of the Riverside/Avondale and St. Johns Quarter Historic Districts and to guide development and redevelopment to support the goals and objectives contained in the Comprehensive Plan and Chapter 307. Application and interpretations of this Subpart shall not be inconsistent with any requirement, process or procedure of Chapter 307, including decisions on applications brought thereunder.
+
+(Ord. 2008-192-E, § 3; Ord. 2009-907-E, § 2)
