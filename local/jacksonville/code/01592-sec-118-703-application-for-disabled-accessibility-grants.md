@@ -1,0 +1,5 @@
+# Sec. 118.703. Application for disabled accessibility grants.
+
+Property owners desiring to participate in this grant program shall submit an application to the Parks, Recreation and Community Services Department on a form prescribed by that Division, together with at least two estimates from licensed contractors showing the costs of renovations to remove architectural barriers. The Disabled Services Division shall review the application and advise the property owner whether the renovations qualify for a reimbursement grant under this subsection. Upon completion of the work necessary to complete the renovations, the property owner shall submit a request for partial reimbursement, which shall include a paid receipt from a licensed contractor for the work done and photographs depicting the property before and after the renovations are made. If deemed necessary by the Chief of the Disabled Services Division, an inspection of the completed work shall be conducted prior to payment under this Section.
+
+(Ord. 2009-868-E, § 2; Ord. 2011-732-E; Ord. 2013-209-E, § 40)
