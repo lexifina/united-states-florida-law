@@ -1,0 +1,3 @@
+# (b) FCC standards.
+
+The system shall meet all applicable federal guidelines and standards for reception of broadcast signals, including the FCC “guideline” standards for reception of broadcast signals, as prescribed in 47 CFR 76.601 et seq., as amended from time to time. The signal reception standards as now existing or hereafter issued by the FCC are incorporated into and made a part of this Chapter. Grading of the quality of each locally receivable signal against the performance of the system in delivering that signal to subscribers shall be measured by FCC tests upon request by the Director, but in no case shall a Franchisee be required to submit to such tests more frequently than twice a year absent repeated nonperformance problems.
