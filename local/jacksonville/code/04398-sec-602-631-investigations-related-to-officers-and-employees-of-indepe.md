@@ -1,0 +1,3 @@
+# Sec. 602.631. Investigations related to officers and employees of independent agencies.
+
+In accordance with Section 1.202 of the Charter, officers and employees of independent agencies are subject to the jurisdiction of the Ethics Code. The Office of Ethics, Compliance and Oversight shall defer handling any investigations when the applicable independent agency has an established ethics program with investigatory functions and is appropriately undertaking the investigation. Nothing contained herein shall limit an independent agency from seeking cooperation and assistance from the Office of Ethics, Compliance and Oversight and such assistance being provided. (Ord. 2011-197-E, § 1)
