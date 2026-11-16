@@ -1,0 +1,5 @@
+# Sec. 156.107. Inspection of Premises.
+
+During business hours, the City, the Jacksonville Sheriff’s Office, or their agents may enter the Premises for purposes of inspecting all areas of the Premises otherwise accessible to the general public, to ensure compliance with the provisions of this Chapter or any other ordinances within their authority, including but not limited to the right to enter the Premises and to select and remove any piece(s) of Electronic Equipment to inspect, test and/or have tested to determine compliance with this Chapter. The City of Jacksonville or the Jacksonville Sheriff’s Office may issue to the Permit Holder a show cause order requiring the production on Premises of documents or data relating to the game promotion. Production of the records or inventory shall only be for inspection and review to determine compliance with this Chapter. Within three days of receipt of the show cause order the Permit Holder shall produce all requested records and inventory.
+
+(Ord. 2010-326-E, § 3)
