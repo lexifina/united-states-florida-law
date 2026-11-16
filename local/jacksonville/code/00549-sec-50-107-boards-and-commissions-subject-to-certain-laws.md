@@ -1,0 +1,6 @@
+# Sec. 50.107. Boards and commissions subject to certain laws.
+
+Each board and commission is subject to the provisions of F.S. Ch. 119 and F.S. Ch. 286 (the Public Records Law and the Government in the Sunshine Law, respectively) and any exceptions as provided for by Florida law, specifically Section 112.324 (Commission on Ethics). Each prospective member of a board or commission of the City shall be provided with a summary of F.S. Ch. 119 and F.S. Ch. 286, prepared by the Office of Ethics, Compliance and Oversight and the Office of General Counsel, by the nominating authority prior to the prospective member’s acceptance of such nomination. Furthermore,
+each prospective member shall acknowledge receipt of these documents and shall acknowledge an understanding of the duties and responsibilities of such membership, as imposed by such laws, prior to confirmation of the prospective member by the Council. The rules of each board and commission shall designate a custodian of the records of the board or commission, who shall be responsible for their safekeeping and administration according to F.S. Ch. 119 and Part 2, Chapter 124.
+
+(Ord. 83-591-400, § 1; Ord. 88-131-50, § 1; Ord. 2010-172-E, § 1; Ord. 2015-268-E, § 1)
