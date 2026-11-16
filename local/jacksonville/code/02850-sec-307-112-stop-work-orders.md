@@ -1,0 +1,5 @@
+# Sec. 307.112. Stop work orders.
+
+Upon notice from the Director of the Planning and Development Department or his or her designee, work on any structure or property that is being done contrary to the provisions of this Chapter shall immediately cease. Such notice shall be in writing and shall be given to the owner of the property or to his or her agent or to the person conducting such improper work and shall state the particular code provision such work violates and the conditions under which work may be resumed. Failure to comply with the terms and conditions of a stop work order issued pursuant to this Section shall constitute a violation of this Chapter, subject to enforcement pursuant to Section 307.111. Issuance of a stop work order shall not absolve the property owner, his or her agent, or the person conducting the improper work from complying with the demolition by neglect provisions of Section 307.110(a).
+
+(Ord. 90-706-486, § 3; Ord. 94-337-183, § 16; Ord. No. 2006-847-E, § 1)
