@@ -1,0 +1,3 @@
+# Sec. 320.705. Stop work orders.
+
+Upon notice from the Building Official, work on any building, structure, electrical, gas, mechanical or plumbing system that is being done contrary to the provisions of this Code or in a dangerous or unsafe manner, shall immediately cease. Such notice shall be in writing and shall be given to the owner of the property or to his agent, or to the person doing the work, and shall state the conditions under which work may be resumed. Where an emergency exists, the Building Official shall not be required to give notice prior to stopping the work. (Ord. 2001-1160-E, § 1)
