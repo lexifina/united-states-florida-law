@@ -1,0 +1,3 @@
+# Sec. 790.107. Computation of tax when paid monthly and quarterly—Annually.
+
+In all cases where the seller of electricity, metered or bottled gas (natural, liquefied petroleum gas or manufactured), or water service collects the price thereof at monthly periods or, in the case of water service, at quarter-annual periods, the tax hereby imposed and levied may be computed on the aggregate amount of purchase, except fuel adjustment charges on which no tax is levied, during the monthly or quarter-annual period; provided, that the amount of the tax to be collected shall be the nearest whole cent to the amount computed. (Ord. No. 2002-794-E, § 1)
