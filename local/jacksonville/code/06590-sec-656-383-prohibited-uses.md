@@ -1,0 +1,5 @@
+# Sec. 656.383. Prohibited uses.
+
+The following nonexclusive list of uses are not permitted anywhere within a TND: Vending machines, including newspaper, except as an accessory use within a commercial building; detached signs; chemical manufacturing, storage or distribution as a primary use; gun shops, pawn shops, chicken hatcheries, packing houses, tire vulcanizing and retreading, automobile sales and rental, any commercial use in which patrons remain in their automobiles while receiving goods or services, except service stations; on-site enameling, painting or plating of materials for off-site use, except artists’ studios and as provided in the workshop land use category; outdoor advertising or billboards; terminal or yard used for the business of carting, moving, or hauling goods, except delivery of goods to businesses within a TND; prisons or detention centers, except as accessory to a police station; manufacture, storage or disposal of hazardous waste materials; scrap yards; mobile homes; sand, gravel or other mineral extraction; or kennels.
+
+(Ord. 94-607-773, § 1)
