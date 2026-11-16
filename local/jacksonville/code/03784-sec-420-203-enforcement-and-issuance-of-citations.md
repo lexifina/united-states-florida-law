@@ -1,0 +1,5 @@
+# Sec. 420.203. Enforcement and issuance of citations.
+
+The Director of Fire and Rescue and the Sheriff shall be responsible for the enforcement of this Part. The employees designated in writing by the Director of Fire and Rescue together with officers of the Sheriff’s Office are authorized to issue citations hereunder. In addition to issuing citations under this Chapter 420, the Fire and Rescue Department is authorized to act for and on behalf of the Neighborhoods Department in issuing citations under Chapter 360, Ordinance Code; provided, however, that the Environmental and Compliance Department shall provide the citation forms to be used and shall provide proper training for issuance of such citations; provided further that the Fire and Rescue Department shall issue such citations only with respect to open burning situations as contemplated in Part 8, Chapter 360, Ordinance Code, and only when the Fire and Rescue Department responds to an open burning call outside the normal hours of operation of the Neighborhoods Department.
+
+(Ord. 97-539-E, § 6; Ord. 2008-513-E, § 1; Ord. 2011-732-E; Ord. 2013-209-E, § 40; Ord. 2016-140-E, § 16)
