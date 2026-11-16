@@ -1,0 +1,10 @@
+# Sec. 748.305. Project notice to abutting property owners required; applicability.
+
+(a) Periodic maintenance projects. Except in the case of an emergency, the City shall provide, or require its contractor to provide, notice regarding periodic maintenance projects to property owners abutting Roads undergoing periodic maintenance. Such notice shall be provided in advance via door hanger at least two days prior to the estimated project start date and by posting a conspicuous project sign in the vicinity of the project area at least five days prior to the estimated project start date. Such project sign and door hanger shall at a minimum include the following information: (i) project name; (ii) estimated expected completion date by season (e.g., fall/winter) and year; and (iii) City phone number to obtain further information regarding the project.
+
+(b) City environmental remediation projects. Except in the case of an emergency, the City shall provide, or require its contractor to provide, notice regarding City environmental remediation to property owners abutting Roads affected
+by City environmental remediation projects through pedestrian sidewalk or Road closures. Such notice shall be provided in advance via a door hanger at least two days prior to the estimated project start date and by posting a conspicuous project sign in the vicinity of the project area at least five days prior to the estimated project start date. Such project sign and door hanger shall at a minimum include the following information: (i) project name; (ii) estimated expected completion date by season (e.g., fall/winter) and year; and (iii) City phone number to obtain further information regarding the project.
+
+(c) Applicability. This Section shall only apply to (i) a periodic maintenance project that has duration of more than seven days and is performed by a contractor under a City contract procured through Chapter 126, Ordinance Code, regardless of the project funding source; and (ii) a City environmental remediation project that has duration of more than seven days and affects an adjacent Road or any portion of such Road.
+
+(Ord. 2018-194-E, § 3)
