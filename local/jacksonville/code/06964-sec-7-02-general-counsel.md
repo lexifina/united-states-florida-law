@@ -1,0 +1,7 @@
+# Sec. 7.02. General counsel.
+
+The head of the office of general counsel shall be the general counsel who shall be the chief legal officer for the entire consolidated government, including its independent agencies. The general counsel shall devote his/her entire time and attention to the business of the office and shall not engage in the private practice of law. Any legal opinion rendered by the general counsel shall constitute the final authority for the resolution or interpretation of any legal issue relative to the entire consolidated government and shall be considered valid and binding in its application unless and until it is overruled or modified by a court of competent jurisdiction or an opinion of the Attorney General of the State of Florida dealing with a matter of solely state law.
+
+The general counsel shall devote necessary resources and attention to all of the elected officials, departments and agencies of the consolidated City of Jacksonville and shall make legal decisions on the merits for the consolidated government without preference to any official or agency. The general counsel shall work with those elected officials, departments and agencies to advise them on new or existing state laws interfacing their duties and responsibilities, as well as related standing ordinances and resolutions, and to educate them with regard to conflicting legal issues and to assist them in amicably resolving them.
+
+(Laws of Fla., Ch. 85-435, § 1; Laws of Fla., Ch. 86-400, § 1; Laws of Fla., Ch. 92-341, § 1; Ord. 2014-723-E, § 1)
