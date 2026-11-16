@@ -1,0 +1,5 @@
+# Sec. 111.350. Fire Explorer Trust Fund.
+
+There is hereby created and established a Fire Explorer Trust Fund, a permanent trust fund of the City into which shall be deposited all donations, gifts, grants, transfers, and funds as may from time to time be received by the City (the “Fund”). All sums placed into the Fund, together with any interest accrued, are hereby appropriated for the benefit of the Jacksonville Fire and Rescue Department’s Fire Explorer Post, and such appropriations shall not lapse at the close of any fiscal year but instead shall carry over to the next fiscal year. Such funds as are deposited into this trust account are to be self-appropriating when used for the purpose of assisting in paying for the costs of uniforms, supplies, and application fees. The Director of Finance and Administration or his designee is authorized and
+directed to make disbursements from the Fund upon the written request of the Director of Fire and Rescue or his or her designee.
+(Ord. 2015-732-E, § 4; Ord. 2016-140-E, § 16)
