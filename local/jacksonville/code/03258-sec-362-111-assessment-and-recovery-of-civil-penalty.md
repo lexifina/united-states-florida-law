@@ -1,0 +1,4 @@
+# Sec. 362.111. Assessment and recovery of civil penalty.
+
+Civil penalties shall be assessed by the administrative process in Chapter 360 or, in the alternative, by judicial process in a civil action filed in the name of the City, in a court of competent jurisdiction, giving due consideration to the appropriateness of the penalty with respect to the gravity of the violation, the good faith of the violator and the history of previous violations and the financial ability of the violator to respond. A civil penalty assessed and owed under this Chapter shall be paid to the Tax Collector for deposit into the Environmental Protection Fund established by Section 360.601. An administratively assessed civil penalty under this Section may be recovered in a civil action in the name of the City.
+(Ord. 84-674-684, § 2; Ord. 85-1295-690, § 2; Ord. 88-117-123, § 15)
