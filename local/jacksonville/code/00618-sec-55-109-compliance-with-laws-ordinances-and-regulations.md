@@ -1,0 +1,5 @@
+# Sec. 55.109. Compliance with laws, ordinances and regulations.
+
+All Board Members and employees of the Authority shall comply with all applicable laws, ordinances, and regulations, including but not limited to the State of Florida laws on ethics, as applied to a redevelopment agency under F.S. Ch. 163, Pt. III, the Sunshine Law, F.S. Ch. 286, and the Public Records Act, F.S. Ch. 119. The provisions of F.S. Ch. 112, Part III, including §§ 112.311—112.3175 relating to financial disclosure, shall apply to all Board members and the CEO. All Board members and the CEO shall be required to file the limited financial disclosure form (Form 1) as required by F.S. § 112.3145(1)(a)(2)(g). The provisions of Chapter 602 (Jacksonville Ethics Code), Ordinance Code, including but not limited to Section 602.411 (Disqualification of former officers and employees in matters connected with former duties or official responsibilities; disqualification of partners), and Section 602.412 (Prohibited future employment), Ordinance Code, shall be applicable to all Board members, the CEO and any other employees of the Authority.
+
+(Ord. 2012-364-E, § 2; Ord. 2016-140-E, § 14)
