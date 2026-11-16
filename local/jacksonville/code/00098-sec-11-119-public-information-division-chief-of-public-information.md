@@ -1,0 +1,5 @@
+# Sec. 11.119. Public Information Division, Chief of Public Information.
+
+There is hereby created Public Information Division, which shall serve as a resource to all Divisions of the Office. The Public Information Division shall be under the general direction and supervision of the Chief of Public Information who shall be appointed by the Personnel Committee and confirmed by the Council, and serve at the pleasure of the Personnel Committee and the Council and shall not be in the classified service of the City and shall not be subject to the Civil Service laws affecting the City. The Chief of Public Information shall be under the supervision of, and shall report to, the Council Secretary. The Public Information Division shall: maintain a public information office; create and maintain contracts and/or facilities for public broadcasts of the Council meetings, with the approval of the Council Secretary; and be responsible for audio visual technical support as needed by the Council.
+
+(Ord. 1999-418-E, § 1; Ord. 2000-793-E, § 1)
