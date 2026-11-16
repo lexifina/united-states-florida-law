@@ -1,0 +1,3 @@
+# Sec. 656.202. Zoning Atlas.
+
+The Zoning Atlas of the City, together with all lawfully adopted explanatory material shown thereon or therewith, is hereby adopted by reference and made a part of the Zoning Code. A reproducible copy of the Zoning Atlas shall be maintained in the Department by the Director, or his designee, who is authorized to determine the current zoning status of a parcel of land from this copy of the Zoning Atlas, as it may be amended from time to time pursuant to Section 656.203. Copies of the Zoning Atlas shall be kept on public display in the offices of the Planning and Development Department and online at http://www.coj.net/departments/finance/city-fee-s.aspx. (Ord. 91-59-148, § 1; Ord. 96-692-433, § 2; Ord. 98-678-E, § 4; Ord. 2017-318-E, § 13)
