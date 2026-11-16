@@ -1,0 +1,3 @@
+# Sec. 656.201. Establishment of districts.
+
+The City is hereby divided into zoning districts as set out in the Zoning Code and the boundaries of the districts are as shown on the Zoning Atlas of the City as it may be amended from time to time. In the establishing, combining, amending and abolishing of zoning districts, the Comprehensive Plan shall be taken into account and no district or districts may be established, combined, amended or abolished in a manner which is inconsistent with the Comprehensive Plan, unless and until the Council amends the Comprehensive Plan. (Ord. 91-59-148, § 1; Ord. 98-678-E, § 4)
