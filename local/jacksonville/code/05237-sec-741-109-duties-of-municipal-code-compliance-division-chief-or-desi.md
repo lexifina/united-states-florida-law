@@ -1,0 +1,5 @@
+# Sec. 741.109. Duties of Municipal Code Compliance Division Chief or Designee.
+
+(a) The Division Chief of the Municipal Code Compliance Division (or successor) of the City of Jacksonville, or his or her designee, shall have the duty to enforce Part III of Chapter 741 through (1) such assigned personnel as the Division Chief or designee determines to be appropriate and (2) such members of the public who are certified by the Division Chief or designee to issue citations for violations of Chapter 741, Part III.
+
+(b) The certification to issue citations shall extend only to those members of the public (1) who have received such training and instruction for issuing citations hereunder as determined to be appropriate by the Division Chief or designee, and (2) who satisfy such criteria, if any, as may be established by the Office of General Counsel. No member of the public shall be certified unless he or she is able to appear in court to provide testimony, if necessary, in connection with any enforcement action involving a citation that he or she may sign. The City may revoke certification to any individual for any reason and at any time. (Ord. 2010-253-E, § 13)
