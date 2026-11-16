@@ -1,0 +1,4 @@
+# Sec. 360.404.2. Hearings on administrative declarations regarding Derelict Vessels, At-Risk/Public Nuisance Vessels, and Anchoring Limitation/Public Nuisance Vessels.
+
+Hearings requested by adversely affected vessel owners who have received notice from the City of an intent to remove and dispose a vessel declared to be a Derelict Vessel, under Section 388.311, an At-Risk/Public Nuisance Vessel, under Section 388.311, or an Anchoring Limitation/Public Nuisance Vessel, under Section 388.412, shall be conducted as provided in Section 388.310. Requirements of the form and service of notice, applicable time periods, procedure for hearings, review or hearing by the Board, and the scope of appeals, are as described in Section 388.310, and as incorporated in the Rules promulgated by the Board.
+(Ord. 2025-432-E, § 10)
