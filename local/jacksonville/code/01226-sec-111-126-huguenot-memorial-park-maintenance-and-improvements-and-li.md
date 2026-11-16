@@ -1,0 +1,5 @@
+# Sec. 111.126. Huguenot Memorial Park Maintenance and Improvements and Lifeguard Services Trust Fund.
+
+There is created the Huguenot Memorial Park Maintenance and Improvements and Lifeguard Services Trust Fund, a permanent trust fund of the City. A separate trust fund and associated accounts shall be created by the Director of Finance and Administration for administering the fund. There shall be paid into the fund all revenues received by the City and interest thereon in connection with admission fees, rentals, equipment and service charges and other funds from activities and events occurring at Huguenot Memorial Park. All expenditures made from the fund shall be for maintenance, lifeguard services and capital improvements and to offset operating expenses associated with Huguenot Memorial Park. Subject to appropriation by the City Council, the Director of Finance and Administration is authorized and directed to make disbursements from the fund upon the written request of the Director of Neighborhoods.
+
+(Ord. 2017-279-E, § 2)
