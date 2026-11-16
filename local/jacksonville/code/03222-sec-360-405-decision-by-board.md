@@ -1,0 +1,4 @@
+# Sec. 360.405. Decision by Board.
+
+The Board may adopt the recommended order as the final order of the Board. The Board in its final order may reject or modify the conclusions of law and interpretation of administrative rules in the recommended order, but may not reject or modify the findings of fact unless the Board first determines from a review of the complete record, and states with particularity in the order, that the findings of fact were not based upon competent substantial evidence or that the proceedings on which the findings were based did not comply with essential requirements of law. The Board may accept the recommended penalty in a recommended order, but may not reduce or increase it without a review of the complete record and without stating with particularity its reasons therefor in the order, by citing to the record in justifying the action.
+(Ord. 88-117-123, § 9)
