@@ -1,0 +1,3 @@
+# Sec. 751.107. Criteria factors.
+
+Priority of providing wastewater lines or water lines with the use of WWS Funds to a subdivision or neighborhood shall be determined by Director of the Public Works in consultation with the VP Water/Wastewater-JEA and the Director of the Duval County Health Department, or designee, in accordance with the following criteria factors developed by the Director of the Public Works Department after consulting with the VP Water/Wastewater-JEA and the Director Duval County Health Department, or designee, and the Chief of the Environmental Quality Division. The criteria factors developed shall include:
