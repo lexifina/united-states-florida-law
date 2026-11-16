@@ -1,0 +1,3 @@
+# Sec. 104.107. Other positions may be covered.
+
+The members of the Boards and Commissions included in Title IV (except the members of the Board of Pension Trustees), the members of the Advisory Boards, the members of the Planning Commission and the members of the Jacksonville Health Facilities Authority may also be included under the blanket facility bond authorized by Section 104.101(b), if authorized by the Mayor and under rules adopted by the Director of Finance and Administration. The cost of obtaining coverage shall be paid by the agencies when members are covered. (Ord. 83-591-400, § 1; Ord. 86-1136-591, § 1; Ord. 2016-140-E, § 16)
