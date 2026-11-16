@@ -1,0 +1,9 @@
+# Sec. 92.08. Local Petition amendment.
+
+Supplemental to that information required by a final report of Counsel, report and recommendation of the Department or by the Council or a committee thereof, petitioners are encouraged to provide full and complete information and to amend Local Petitions so long as all amendments, supplements, clarification or further information related to Local Petitions are filed with Counsel at least seven days before the date of the public hearing before Council, except that consents of landowners required to be amended or modified due to a change in the identity or makeup of any landowner or alteration or modification of the legal description of real property may be filed with Counsel up to three days prior to the public hearing before Council.
+
+A petitioner shall provide to Counsel at least 24 copies of any Local Petition amendment, supplement, clarification or further information that may be filed following petitioner’s tender to Counsel of the 24 additional copies of a Local Petition as prescribed hereinabove, and shall provide to Counsel no less than three copies in all other cases. In all cases, Counsel shall retain a copy, deliver one copy to the Department and deliver the remaining amendment, supplement, clarification or additional information copies to the Chief of Legislative Services for further distribution to the Council.
+
+The fact that a Local Petition or any element thereof or attachment thereto has been determined by Counsel or the Department to be complete, sufficient, true or correct, or determined subject to or not subject to amendment, supplement, clarification or tender of additional information, shall not limit or estop the City Council or committee thereof from making a contrary determination or making a determination subject to or not subject to Local Petition amendment, supplement, clarification or tender of additional information.
+
+(Ord. 2004-402-E, § 2)
