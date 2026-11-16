@@ -1,0 +1,5 @@
+# Sec. 70.107. Coordination of tourist development efforts; advisory committees.
+
+The Tourist Council shall be responsible for coordination of tourist development efforts throughout the City. To assist it in the fulfillment of this responsibility, the Tourist Council may by rule create one or more advisory committees consisting of representatives of the contract provider(s) of Tourist Development Plan components performed on behalf of the City, the Jacksonville Chamber of Commerce, Inc., the North Florida Hotel & Lodging Association, Inc., or similar organizations, the Jacksonville Aviation Authority, travel agencies, advertisers and promoters of tourism for the Jacksonville area, airlines, railroads, steamship companies and highway carriers and other groups, organizations, businesses and persons who are involved in the tourist industry and have demonstrated an interest in tourist development. An advisory committee may be permanent or ad hoc and its area of responsibility shall be established, expanded, contracted or changed by the Tourist Council as it deems necessary and advisable.
+
+(Ord. 2016-599-E, § 4)
