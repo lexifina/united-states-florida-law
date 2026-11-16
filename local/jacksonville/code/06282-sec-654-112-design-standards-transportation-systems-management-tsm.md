@@ -1,0 +1,5 @@
+# Sec. 654.112. Design standards: transportation systems management (TSM).
+
+Improvements to the existing transportation network which do not entail the addition of through lanes will be implemented for the development of new sites, when TSM improvements are necessary and adequate to maintain an acceptable level of service. Additional through lanes will only be permitted if it is determined in the development review process that TSM improvements are not adequate to maintain an acceptable level of service. TSM improvements include high occupancy vehicle (HOV) lanes, exclusive bus lanes, tuning lanes, acceleration/deceleration lanes, intersection improvements, synchronization of traffic signals, the promotion of ride-sharing and van-pooling with preferential parking for the vehicles used for this purpose, the implementation of staggered work hours, the subsidization of transit fares or other such measures deemed by the Department to be acceptable and effective.
+
+(Ord. 91-58-147, § 1; Ord. 2002-714-E, § 5; Ord. 2013-185-E, § 6)
