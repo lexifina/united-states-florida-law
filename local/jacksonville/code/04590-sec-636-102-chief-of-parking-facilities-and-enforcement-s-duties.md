@@ -1,0 +1,10 @@
+# Sec. 636.102. Chief of Parking Facilities and Enforcement’s duties.
+
+The Chief of Parking Facilities and Enforcement shall have exclusive control of and shall have printed uniform traffic citations which shall be prenumbered or computer generated citations and which shall be issued to the parking enforcement specialists, the Sheriff’s Office, the Disabled Services Division and the Jacksonville International Airport. The Chief of Parking Facilities and Enforcement shall employ parking enforcement specialists who shall have the duty to check all parking meters for indications of illegal parking, and to give notice of the violation of ordinances regulating the parking of vehicles in any parking space adjacent to a parking meter and the use of parking meters and, in any street block of the City in which parking meters are installed, all other ordinances regulating the parking of vehicles, whether parked in a space adjacent to a parking meter or not. Notice of a violation of a parking ordinance, by either a parking enforcement specialist, a law enforcement officer or personnel of the Disabled Services Division who are certified to issue parking citations, shall be given by leaving a citation specifying the violation with the registered owner or operator of the vehicle or by attaching the citation to the vehicle if it is unattended. For handwritten citations a duplicate copy of each citation shall be made and filed by the parking enforcement specialist, law enforcement officer, or personnel of the Disabled Services Division who are certified to issue parking citations, with his or her signature affixed to it, with the Chief of Parking Facilities and Enforcement, at the close of each day’s work. Computer generated citations shall be electronically transferred to the main office for processing. The Chief of
+JACKSONVILLE ORDINANCE CODE
+
+Parking Facilities and Enforcement shall provide to the Tax Collector a computer print-out of all parking citations issued on a daily basis.
+
+(Ord. 73-1489-760, § 1; Ord. 83-591-400, § 1; Ord. 83-938-488, § 1; Ord. 98-182-E, § 1; Ord. 2005-59-E, § 1)
+
+Note—Former § 300.102.
