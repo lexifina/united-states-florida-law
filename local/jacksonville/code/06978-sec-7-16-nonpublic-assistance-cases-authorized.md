@@ -1,0 +1,7 @@
+# Sec. 7.16. Nonpublic assistance cases authorized.
+
+The support enforcement activity is authorized to accept cases not referred to it under section 25.204 of the Ordinance Code of the City of Jacksonville in which there already exist court orders for child support entered by the courts of this state or any other jurisdiction and may, with respect to these cases, request the circuit court to enforce the orders, using contempt proceedings only. The general counsel, assistant general counsel, or an assistant counsel assigned to the support enforcement activity may represent private individuals for the purpose of seeking enforcement of court orders for child support as provided in this section and the general counsel shall establish a schedule of fees to be charged in these cases, which schedule may provide for the charging of no fee in appropriate instances and a
+
+CHARTER
+
+requirement that public assistance moneys being furnished to a client be used to pay a fee so charged. The support enforcement activity may conduct investigations and handle ancillary matters connected with the cases hereby authorized to be accepted as shall be necessary to effect the purpose expressed in this section. The authority granted under sections 25.204 and 25.206 of the Ordinance Code of the City of Jacksonville shall apply to the cases authorized under this section. (Laws of Fla., Ch. 85-435, § 1; Laws of Fla., Ch. 92-341, § 1; Ord. 2014-723-E, § 1)
