@@ -1,0 +1,3 @@
+# Sec. 634.106. Teen and juvenile programs.
+
+Pursuant to F.S. § 939.185, and Section 111.385, Ordinance Code, that portion of those court costs assessed, collected, and deposited into the "Court Cost $65 Trust Fund Per Sec. 939.185 F.S." that are authorized to be allocated in support of juvenile assessment centers, and other juvenile alternative programs, shall be deposited into the Judicial Alternative to Incarceration and Family Reunification Trust Fund established in Section 110.367, Ordinance Code, specifically for the operation and administration of juvenile assessment and other juvenile alternative programs. (Ord. 2001-425-E, § 1; Ord. 2004-609-E, § 3; Ord. 2005-683-E, § 4; Ord. 2008-1058-E, § 2)
