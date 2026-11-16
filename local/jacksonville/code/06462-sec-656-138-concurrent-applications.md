@@ -1,0 +1,10 @@
+# Sec. 656.138. Concurrent applications.
+
+Applications on the same property, except for those properties located in the Downtown Overlay Zone, which include one or more combinations for zoning exception(s) and/or variance(s) and/or administrative deviation(s) and/or waiver(s) for minimum distance requirements for liquor license locations and no rezoning of land may be processed and approved or disapproved in a concurrent manner by the Planning Commission. For administrative deviations heard by the Planning Commission, pursuant to this Section, the Planning Commission shall apply the criteria set forth in Section 656.109, Ordinance Code. Appeals of Planning Commission decisions on administrative deviations, pursuant to this Section, shall be processed consistent with Sections 656.140, 656.141, 656.142, 656.143, 655.144 and 656.145, Ordinance Code. Applications on the same
+$\S 656.138$
+
+property, except for those properties located in the Downtown Overlay Zone, which include a rezoning, waiver for the minimum street frontage requirement and/or sign waiver and one or more of the following: zoning exception(s) and/or variance(s) and/or administrative deviation(s) and/or waiver(s) for minimum distance requirements for liquor license locations may be processed and approved or disapproved in a concurrent manner by the City Council. For zoning exception(s), variance(s), administrative deviation(s) and/or waiver(s) for minimum distance requirements for liquor license locations heard by the City Council, pursuant to this Section, the City Council shall apply the criteria set forth in Sections 656.131, 656.132, 656.109, and 656.133, Ordinance Code, respectively. City Council decisions on zoning exception(s), variance(s), administrative deviation(s) and/or waiver(s) for minimum distance requirements for liquor license locations, pursuant to this Section shall be deemed the final action of the City.
+
+(Ord. 91-59-148, § 1; Ord. 98-678-E, § 3; Ord. 2010-450-E, § 1)
+
+Note—Former § 656.137.
