@@ -1,0 +1,7 @@
+# Sec. 790.104. Records of purchases; inspection.
+
+(a) Each seller of electricity, metered or bottled gas (natural, liquefied, petroleum gas or manufactured), or water service shall keep applicable records as provided in F.S. § 166.234(1), as amended, showing all purchases in the City of the service, which records shall show the price charged upon each purchase (showing as separate amounts the fuel adjustment charge upon which no tax is collected and all other charges upon which the tax levied hereby is collected), the date thereof and the date of payment thereof, and the records shall be kept open for inspection by the duly authorized agents of the City during business hours on all business days. The duly authorized agents of the City shall have the right, power and authority to audit, examine, and make transcripts of any and all business and/or sales records including those records stored on computer software or otherwise kept by electronic means, in any way pertaining to the sale, within the City limits during such times as they may desire. It shall be the duty of the Tax Collector to inspect the records in order to determine that the tax hereby imposed and levied is being properly reported and paid to the City by each seller of the service.
+
+(b) Providers of services taxable in accordance with the provisions of this Chapter are subject to audit under F.S. § 166.234, as amended.
+
+(Ord. No. 2002-794-E, § 1)
