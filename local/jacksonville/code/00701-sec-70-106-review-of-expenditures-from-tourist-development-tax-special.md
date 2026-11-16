@@ -1,0 +1,5 @@
+# Sec. 70.106. Review of expenditures from tourist development tax special revenue fund.
+
+The Tourist Council shall exercise and perform a strict review of expenditures from the Tourist Development Tax Special Revenue Fund as required by F.S. § 125.0104. At least quarterly, and more often if required by the Tourist Council, the City Comptroller, or designee, shall furnish the Tourist Council with a report of expenditures from the fund in such detail as the Tourist Council prescribes. Private groups, organizations, firms and persons entering into contracts with and performing services for the Tourist Council shall also be required to furnish reports on the application of funds disbursed to them from the Tourist Development Tax Special Revenue Fund at least quarterly, and more often if required by the Tourist Council, in such form and detail as the Tourist Council prescribes. The Tourist Council shall report unauthorized expenditures to the City Council and to the State Department of Revenue as required by F.S. § 125.0104.
+
+(Ord. 2016-599-E, § 4)
