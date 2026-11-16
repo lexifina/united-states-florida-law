@@ -1,0 +1,21 @@
+# Illustration 6.2.H River Views and Height of Buildings
+
+The purpose of the Riverfront Zones, depicted in Table 6.2.H below, is to protect pedestrian scale along the waterfront and provide for spacing horizontally through corridors to promote the views of and access to the river. Because the land generally slopes down to the river, attention must be paid to the views to the river from a higher elevation as one's vantage point recedes from the river.
+
+The purpose of the Waterfront Design regulations is to: 1) protect and promote the City's downtown waterfront as a community resource, 2) provide for an orderly development or redevelopment of the waterfront, 3) foster high quality design of the riverfront development, 4) ensure increased public access to and along the water's edge, and 5) create a pedestrian-oriented environment along the waterfront. The following requirements shall apply to all property located along the St. Johns River waterfront.
+2. Requirements for River View and Access Corridors: View and Access Corridors (which provide both view and physical public access and are generally perpendicular to the waterfront) and rights-of-way shall be maintained by adherence to the following:
+
+(a) No existing public right-of-way, opened or unopened, or View and Access Corridor as required by this Section, which leads to or toward the riverfront may be closed, abandoned, vacated, or visually blocked from street level up to a height of 35 feet as measured at the river side of the first street that is generally parallel to the river, unless an alternate public View and Access Corridor meeting the requirements below is provided. Any alternate View and Access Corridor shall:
+
+(1) Be of equal width parallel to the water and length perpendicular to the water as the right-of-way or View and Access Corridor to be closed or blocked; and
+
+(2) Be located such that the distance between View and Access Corridors after the contemplated closure is no more than 300 feet from the centerline of one to another except as provided in (4) below; and
+
+(3) Connect to the first street that is generally parallel to the river; and
+
+(4) Where feasible, align with a longer existing perpendicular View and Access Corridor landward of the first street that is generally parallel to the river. In order to achieve this alignment, a distance of up to 350 feet between rights-of-way and View and Access Corridors would be allowed administratively without the need for Deviation provided the Corridor width is also proportionately increased beyond the 40-foot minimum.
+
+(b) Where the distances between the centerlines of generally perpendicular rights-of-way or View and Access Corridors running between the first street generally parallel to the river and the river exceeds 300 feet one or more additional 40-foot wide (minimum) and 35-foot in height (minimum) easement(s) for View and Access Corridor(s) to the river shall be provided, generally perpendicular to the river and perpendicular to the first street parallel to the river, to the extent possible, such that the distance between the inside edges of the View and Access Corridor easements or rights-of-way shall not exceed 250 feet. By way of explanation, a building may be designed for River View Zones B and C, and in the unlimited height area, to a maximum of 250 feet in length generally parallel to the river, but more importantly, parallel to the first street that generally parallels the river in order to provide a meaningful view to the river from that first street. If an existing View and Access Corridor is not located every 300 feet (centerline to centerline), then the View and Access Corridor to be provided shall be aligned with
+a longer existing perpendicular View and Access Corridor landward of the first street that is generally parallel to the river, if feasible. In order to achieve this alignment, a distance of up to 350 feet between Corridors would be allowed administratively without the need for Deviation provided the corridor width is also proportionately increased beyond the 40-foot minimum.
+
+(c) The View and Access Corridor shall be a landscaped easement, open to the public as a walkway. The View and Access Corridor shall be designed to allow, and specifically invite public physical and visual access to the river. See Illustration 6.2.H-2, below.
