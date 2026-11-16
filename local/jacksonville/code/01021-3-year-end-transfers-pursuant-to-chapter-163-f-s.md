@@ -1,0 +1,3 @@
+# (3) Year-end Transfers pursuant to Chapter 163, F.S.
+
+Prior to the end of the fiscal year, a CRA Board is authorized to transfer funds remaining in all CRA Budget Categories pursuant to the requirements of Section 500.112, Ordinance Code, and F.S. § 163.387(7)(b), (c) or (d). Pursuant to F.S. § 163.387(7)(a), any funds remaining in the Trust Fund at the end of the fiscal year that have not been encumbered or allocated to an activity that carries over as provided in this Subpart and that have not been allocated in accordance with F.S. § 163.387(7)(b), (c) or (d), as amended, shall be returned to the General Fund of the City on an annual basis, or in the case of the DIA, as required in Section 111.640, Ordinance Code.
