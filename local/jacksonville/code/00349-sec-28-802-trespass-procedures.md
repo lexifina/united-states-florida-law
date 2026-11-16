@@ -1,0 +1,13 @@
+# Sec. 28.802. Trespass Procedures.
+
+(a) *Trespass for violation of Certain State Statutes.* If a person is arrested based upon probable cause to believe that the person has committed any of the offenses enumerated in F.S. Chs. 790 (Weapons and Firearms), 749 (Sexual Battery), 796 (Prostitution), and 800 (Lewdness; Indecent Exposure) or any felony involving violence within a City park, beach, dock, marina or other recreational area or facility, the Jacksonville Sheriff’s Office shall exclude that person from all City parks, beaches, docks, marinas or other recreational areas or facilities for a period of one year. If a person is arrested based upon probable cause to believe that the person has committed any of the offenses enumerated in F.S. Ch. 806 (Arson and Criminal Mischief) within a City park, beach, dock, marina or other recreational area or facility, the Jacksonville Sheriff’s Office shall exclude for a period of one year that person from the particular City park, beach, dock, marina or other recreational area or facility where the offense occurred. Upon arrest, every person excluded shall be provided a notice of trespass after warning, in accordance with this Part.
+
+(b) *Trespass for violation of Park Rules, Jacksonville Ordinance Code and State Statutes not listed above.* If a person is cited for violation of Park Rules, Jacksonville Ordinance Code or State Statutes not listed above, the Jacksonville Sheriff’s Office may exclude for a period of one year that person from the particular City park, beach, dock, marina or other recreational area or facility where the offense occurred for a period of one year. However, if a person is cited for two or more violations within 30 days of the same Park Rule, Jacksonville Ordinance Code or State Statute, in two or more City parks, beaches, docks, marinas or other recreational areas or facilities, the Jacksonville Sheriff’s Office may exclude for a period of one year that person from all City parks, beaches, docks, marinas or other recreational areas or facilities. Any person excluded under this subsection shall be provided a notice of trespass after warning in accordance with this Part.
+
+(c) The notice of trespass after warning shall be in writing with a case number and a copy delivered to the excluded person. The notice of trespass after warning shall specify the following:
+
+(1) The areas designated as public facilities by the Director and a list of the facility or facilities from which that person is excluded; and
+
+(2) Information concerning the right to appeal the exclusion to a hearing officer.
+
+(Ord. 2007-839-E, § 7; Ord. 2017-1-E, § 1; Ord. 2025-432-E, § 14)
