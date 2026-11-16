@@ -1,0 +1,5 @@
+# Sec. 117.102. Application.
+
+The Mayor is authorized to make application and execute necessary contracts and other documents in the form prescribed by the United States Government for grants to be made to the City to assist in defraying the costs of the projects generally described in the catalog referred to in Section 117.101. The Mayor is further authorized to make application and execute necessary contracts and other documents in the form prescribed by the State of Florida or other public or private entities for grants to be made to the City to assist in defraying the cost of projects for the furtherance of the public health, welfare and recreation as may be available from the State of Florida or other public or private entities from time to time. The Mayor is authorized to (i) execute grant applications electronically and digitally as required by the entity providing a grant to the City; and (ii) delegate any authority granted under this Chapter in accordance with Section 20.107, Ordinance Code.
+
+(Ord. 84-1281-764, § 1; Ord. 89-392-184, § 2; Ord. 2022-450-E, § 1)
