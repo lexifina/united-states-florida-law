@@ -1,0 +1,3 @@
+# Sec. 710.104. Technical and operational standards.
+
+The policy of the City with respect to technical and operational standards is to require that the cable television system be safely constructed and operated and that the system’s components be durable and reliable. Signal reception standards and subscriber reviewing standards shall be maintained at all times by the Franchisee at a level at least equal to the minimum standards prescribed by the FCC now and hereafter. Overall technical performance of the system shall be assessed in relation to these standards. The Franchisee shall meet all FCC technical and operational standards.
