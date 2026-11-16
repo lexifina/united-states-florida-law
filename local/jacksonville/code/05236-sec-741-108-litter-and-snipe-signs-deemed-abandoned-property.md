@@ -1,0 +1,3 @@
+# Sec. 741.108. Litter and snipe signs deemed abandoned property.
+
+Any litter or snipe sign placed on or affixed to public property or placed in the right-of-way, including but not limited to public property and rights-of-way along or adjoining any roadway, in violation of this Part III is hereby declared to be abandoned property and is thereby subject to being removed by any person, so long as such removal is accomplished in a safe and peaceful manner. Nothing herein shall be construed to permit any person who removes such abandoned property to do so in a manner that endangers any person, property or the safety of any other person traveling on such roadway. (Ord. 2010-253-E, § 13)
