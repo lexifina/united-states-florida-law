@@ -1,0 +1,3 @@
+# (ii) If a rear yard is designated in a lot's historic plat, that yard shall be deemed a rear yard for zoning purposes within this Overlay, unless otherwise specifically stated herein.
+
+(4) The term "combined" with reference to the required side yard means that one side of two may be reduced, so long as the total of the two side yards equals the required combined amount, with the reduction limited as follows: ten-foot combined, one side yard may be reduced to three feet; 12-foot combined, one side yard may be reduced to four feet; 15-foot combined, one side yard may be reduced to five feet; 20-foot combined, one side yard may be reduced to 7.5 feet.
