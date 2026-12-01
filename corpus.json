@@ -1,0 +1,17 @@
+{
+  "corpus": "us/florida/acts",
+  "path": "united-states/florida/acts",
+  "name": "Florida law: the constitution, the code, session laws, the administrative code, court rules and city codes",
+  "label": "Florida law",
+  "language": "en",
+  "code": "US-FL",
+  "coverage": "16,138 dated versions of 41,345 files from 1888-08-07 to 2026-11-30: constitution 215 files; code 25,680 files; session laws 7,243 files, 1989-2026; administrative code 2,391 files; court rules 10 files; city codes (1 city) 5,806 files",
+  "history": "in-force",
+  "history_from": "1888-08-07",
+  "record_to": "2026-11-30",
+  "checked_on": "2026-12-01",
+  "in_force_trailer": "In-force",
+  "publisher": "Florida Legislature (Online Sunshine)",
+  "future_branch": "future",
+  "record_note": "Publisher: Florida Legislature (Online Sunshine). Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-florida-regulations-law, lexifina/united-states-florida-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-florida-law-pre-2026-12. 5,805 versions are secondary copies (official source blocked or without a free copy), each labelled."
+}
